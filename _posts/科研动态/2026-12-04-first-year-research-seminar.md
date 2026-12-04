@@ -1,5 +1,5 @@
 ---
-title: "研一组内交流：12 月学术汇报"
+title: "12月研一组内交流，进行学术汇报"
 date: 2026-12-04
 permalink: /news/first-year-research-seminar-2026-12/
 layout: single
